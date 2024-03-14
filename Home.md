@@ -47,7 +47,7 @@ Nadat de database voor de lijsten opnieuw was aangemaakt was dit wel mogelijk. I
 
 Op deze dag heb ik de laatste versie voor deze sprint gepushed met GitHub en daarna online gezet met cyclic.sh waar deze link uitkwam:
 
-
+https://tiny-pink-boa-wrap.cyclic.app
 
 
 
