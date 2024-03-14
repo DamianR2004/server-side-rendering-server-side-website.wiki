@@ -22,6 +22,43 @@ De schetsen van de site zelf heb ik nog niet gemaakt omdat ik graag het design u
 
 
 # Bouwen 🔨
+
+
+
 # Integreren ⚙️
+
+## 14 Maart
+### Site online zetten met Cyclic
+
+Op deze dag heb ik de laatste versie voor deze sprint gepushed met GitHub en daarna online gezet met cyclic.sh waar deze link uitkwam:
+
+
+
+
+
+
 # Testen 👀
+
+## 14 Maart
+
+### Lighthouse test
+
+Ten slotte heb ik ook nog 1 test laten uitvoeren namelijk: Lighthouse. 
+Hier heb ik weer informatie gekregen over hoe ik mijn site iets toegankelijker kan maken. Toen ik mijn site door de lighthouse test had gehaald kwam hier een score van 91 uit.
+
+Er waren nog 2 dingen die ik kon aanpassen om een betere score te krijgen namelijk:
+
+1. Aria labels toevoegen aan links
+2. De pagina bevat een kop, link voor overslaan of herkenningspuntregio
+
+De tweede had ik nog niet eerder gezien maar dit komt waarschijnlijk door het gebruik van EJS in combinatie met een include. In de volgende sprint probeer ik dit op te lossen.
+
+Hieronder heb ik een foto van deze test ingevoegd:
+
+
+<img width="500" alt="Scherm­afbeelding 2024-03-14 om 12 37 37" src="https://github.com/DamianR2004/server-side-rendering-server-side-website/assets/144007686/06f84392-856a-44c5-8c91-c3a28fa4b51b">
+
+
+
+
 
