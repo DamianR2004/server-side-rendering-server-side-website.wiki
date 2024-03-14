@@ -25,6 +25,21 @@ De schetsen van de site zelf heb ik nog niet gemaakt omdat ik graag het design u
 
 
 
+
+
+
+
+## 13 Maart
+
+Op deze dag heb ik de laatste puntjes op de i gezet. Ik heb uiteindelijk alle pagina's weten te verbinden en alle data is ingeladen. Er was nog wel een probleem met de directus database. Want als er 1 huis in verschillende lijsten moest worden geplaatst was dat niet mogelijk. 
+
+Nadat de database voor de lijsten opnieuw was aangemaakt was dit wel mogelijk. Ik heb hiervoor wel een fields link en mijn EJS namen voor moeten aanpassen. Hieronder heb ik 2 stukjes code neergezet die zijn aangepast:
+
+https://github.com/DamianR2004/server-side-rendering-server-side-website/blob/75dd36e891d91996dad0567c6268cc38dcd1230f/server.js#L43-L48
+
+
+https://github.com/DamianR2004/server-side-rendering-server-side-website/blob/75dd36e891d91996dad0567c6268cc38dcd1230f/views/lijst.ejs#L3-L17
+
 # Integreren ⚙️
 
 ## 14 Maart
