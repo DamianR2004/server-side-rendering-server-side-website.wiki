@@ -75,5 +75,24 @@ Hieronder heb ik een foto van deze test ingevoegd:
 
 
 
+### Sprintreview Funda
 
+Ook hadden we op deze dag nog een sprintreview van de opdrachtgever. Hierin kon iedereen zijn werk laten zien en kregen we feedback op het huidige product. Zelf kreeg ik op 3 verschillende punten feedback namelijk:
+
+1. Maak 1 pagina in orde voordat je aan de volgende gaat beginnen
+
+Omdat ik eerst alle data wilde inladen voor de 3 verschillende pagina's had ik minder tijd voor de styling. Mij werd aangeraden om het per pagina aan te pakken. Dus eerst 1 pagina inladen en dan meteen gaan stylen. 
+
+
+2. Maak gebruik van breadcrumbs 
+
+Ook raadden ze aan om breadcrumbs te gebruiken. Hiermee is goed te zien op welke pagina je zit en hoe je terugkan naar een andere pagina.
+
+3. Let op font gaps
+
+Wederom een puntje voor de styling. Ik kan dit aanpassen door margins en paddings aan te passen.
+
+
+Ook ga ik nog even de code naar de opdrachtgever sturen zodat ik daar nog wat extra feedback op kan krijgen.
+ 
 
