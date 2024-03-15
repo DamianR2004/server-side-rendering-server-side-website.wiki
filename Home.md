@@ -96,3 +96,10 @@ Wederom een puntje voor de styling. Ik kan dit aanpassen door margins en padding
 Ook ga ik nog even de code naar de opdrachtgever sturen zodat ik daar nog wat extra feedback op kan krijgen.
  
 
+## 15 Maart
+
+### TEST read.me
+
+
+Op deze dag heb ik nog mijn read.me laten testen door Lisa. In de readme had ik beschreven hoe het project in elkaar zit, welke code ervoor is gebruikt en hoe je het kan installeren. Over het algemeen was de readme duidelijk alleen kon ik nog wat meer comments in mijn code neerzetten, hiermee is het ook duidelijk voor andere mensen die de code willen gebruiken/lezen. 
+
